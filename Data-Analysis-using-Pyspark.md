@@ -1,4 +1,5 @@
 Data Mining
+
 	• Goals and Principles of Data Mining
 	• The Data Mining Process (Data Representation and Preprocessing)
 	• Clustering (k-Means Clustering, Hierarchical Clustering, Density-based Clustering, Proximity
