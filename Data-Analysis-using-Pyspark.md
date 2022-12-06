@@ -12,6 +12,7 @@ Data Mining
 	
 
 Big Data Processing
+
 	- Map-Reduce Programmiermodell
 	- Datenmodelle für strukturierte und unstrukturierte Daten (relational, dokumentenorientiert graphbasiert)
 	- Verteilte Datenbanken und Dateisysteme
