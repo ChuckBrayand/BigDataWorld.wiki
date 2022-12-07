@@ -26,3 +26,23 @@ Big Data Processing
 # Spark
 ## Pyspark
 PySpark is an interface for Apache Spark in Python. It not only allows you to write Spark applications using Python APIs, but also provides the PySpark shell for interactively analyzing your data in a distributed environment. PySpark supports most of Spark’s features such as Spark SQL, DataFrame, Streaming, MLlib (Machine Learning) and Spark Core. https://spark.apache.org/docs/latest/api/python/
+
+1. Spark Architecture and Lifecycle
+
+2. Spark Operations
+
+3.Components of Spark Apache
+
+4. Resilient Distributed Data (RDD)
+
+5.Difference between Transformation and Action
+
+6. Interactive Spark Shell
+
+7. the concept of Directed Acyclic Graph(DAG)
+
+8. Features of Spark
+
+9- Methods of creating Dataframes in pyspark
+
+10-Understanding UDF in spark
